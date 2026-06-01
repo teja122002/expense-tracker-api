@@ -1,0 +1,5 @@
+HOST="localhost"
+USER="your_username"
+PASSWORD="your_password"
+DATABASE="your_database"
+SECRET_KEY="your_secret_key"
