@@ -1,5 +1,0 @@
-HOST="localhost"
-USER="root"
-PASSWORD="root123"
-DATABASE="Expense_tracker"
-SECRET_KEY="Expense@123"
